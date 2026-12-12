@@ -51,18 +51,6 @@ if you want to run it yourself.</p>
 
 <div class="card mb-3">
   <div class="card-body">
-    <h3 class="h5 card-title"><a href="/essays/structure-and-parameters/">Structure is Sparsity</a></h3>
-    <p class="text-muted mb-2">What is actually obtainable about a cell, from what kind of data</p>
-    <p>A biochemical model's structure is the support of its parameter vector, so the line between
-    structure and parameters is a threshold rather than a kind. Bailey's 2001 split into qualitative
-    and quantitative information does not survive putting binding into the network, and Bailey had
-    already built the machine that treats them as one. Twenty-eight sections, seven figures, 90
-    sources read in full.</p>
-  </div>
-</div>
-
-<div class="card mb-3">
-  <div class="card-body">
     <h3 class="h5 card-title"><a href="/essays/reaction-order/">The Order of a Reaction</a></h3>
     <p class="text-muted mb-2">One log-log slope, five names, and the assumption underneath twenty-five years of argument</p>
     <p>The derivative &part;log&thinsp;v/&part;log&thinsp;x was a measurement before it was a theory. van 't Hoff wrote it
